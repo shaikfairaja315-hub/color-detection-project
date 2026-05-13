@@ -1,0 +1,6 @@
+color,color_name,hex,R,G,B
+1,Red,#FF0000,255,0,0
+2,Green,#00FF00,0,255,0
+3,Blue,#0000FF,0,0,255
+4,White,#FFFFFF,255,255,255
+5,Black,#000000,0,0,0
