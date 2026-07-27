@@ -31,4 +31,4 @@ python app.py
 3. Double-click on image to detect colors
 
 ## Author
-Your Name
+shaik fairaja
